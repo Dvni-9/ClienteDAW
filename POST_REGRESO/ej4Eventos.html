@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img id="reloj" src="reloj.gif" style="position:absolute" >
+    <script>
+        const reloj = document.getElementById('reloj');
+
+         document.querySelector("html").addEventListener('mousemove', function(event){
+            //console.log(event.clientX+" "+event.clientY);
+            reloj.style.left=event.clientX+"px";
+            reloj.style.top=event.clientY+"px";
+        });
+        document.addEventListener('click',function(event){
+            const asterisco = document.createElement("div");
+            asterisco.innerHTML='*';
+            astrisco.style.left=event.clientX+"px";
+            astrisco.style.left=event.clientY+"px";
+            document.body.appendChild(asterisco);
+
+        });
+    </script>
+</body>
+</html>

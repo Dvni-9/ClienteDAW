@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <ul>
+      <li id="li1">Pulsa aquí</li>
+      <li id="li2">Segundo li</li>
+    </ul>
+    <script>
+        document.querySelector('ul').addEventListener('click',function(event){
+            console.log(this.nodeName);
+        });
+        document.querySelector('#li1').addEventListener('click',function(event){
+            console.log("Estoy pulsando li1");
+        });
+        
+        document.querySelector('#li2').addEventListener('click',function(event){
+            console.log("Estoy pulsando li2");
+            event.stopPropagation();
+        });
+        
+
+        //ejemplo evento
+        document.querySelector("html").addEventListener('mousemove', function(evenr){
+            console.log(event.clientX+" "+event.clientY);
+        });
+    </script>
+  </body>
+</html>
